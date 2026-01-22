@@ -1,0 +1,18 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "a basic app to deploy",
+  "keywords": [
+    "node"
+  ],
+  "license": "ISC",
+  "author": "mansi sonkar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "npm run start"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
